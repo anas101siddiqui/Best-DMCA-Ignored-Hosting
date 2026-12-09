@@ -193,7 +193,7 @@ QloudHost is a privacy focused offshore hosting provider known for robust DMCA I
  
 ### 🥈 2. OffshoreDedi: Best for Dedicated Servers
  
-🌐 **Website:** [offshorededicated.net](https://offshorededicated.net)
+🌐 **Website:** [offshorededicated.net]
  
 A long running offshore hosting brand (OffshoreDedicated.NET), operating since 2013 and built around DMCA Ignored hosting and internet privacy, with a particular focus on dedicated and streaming servers. 🖥️
  
@@ -255,7 +255,7 @@ Cloud servers start at about $9.99/mo, and 10Gbps+ streaming servers are priced 
  
 ### 🥉 3. VSYS Host: Best for Streaming and IPTV Projects
  
-🌐 **Website:** [vsys.host](https://vsys.host)
+🌐 **Website:** [vsys.host]
  
 A Ukrainian hosting company running offshore infrastructure since 2009, with Tier III data centers in Kyiv (Ukraine) and Amsterdam (Netherlands), plus a presence in the USA. 📡
  
@@ -307,7 +307,7 @@ Streaming, 10 Gbps, 20 Gbps, GPU, and storage servers are quoted per configurati
  
 ### 🏅 4. Shinjiru: Best for Long-Term Offshore Reputation
  
-🌐 **Website:** [shinjiru.com](https://www.shinjiru.com)
+🌐 **Website:** [shinjiru.com]
  
 One of the oldest names in offshore hosting, headquartered in Kuala Lumpur, Malaysia, with 20+ years in the industry and 8 offshore data center locations. 🏛️
  
@@ -341,7 +341,7 @@ One of the oldest names in offshore hosting, headquartered in Kuala Lumpur, Mala
  
 ### 🏅 5. AlexHost: Best Budget Bunker Hosting
  
-🌐 **Website:** [alexhost.com](https://alexhost.com)
+🌐 **Website:** [alexhost.com]
  
 A Moldovan hosting company founded in 2008 that operates from a converted Soviet era bunker data center in Chisinau, one of its most talked about selling points in the offshore hosting community. 🏚️
  
@@ -388,7 +388,7 @@ A Moldovan hosting company founded in 2008 that operates from a converted Soviet
  
 ### 🏅 6. AbeloHost: Best for Adult and Political Content
  
-🌐 **Website:** [abelohost.com](https://abelohost.com)
+🌐 **Website:** [abelohost.com]
  
 A Netherlands based offshore provider, founded in 2012, with a reputation built around hosting adult content and politically sensitive websites. 🇳🇱
  
@@ -439,7 +439,7 @@ Entry dedicated servers use older hardware at lower prices, and most include a 1
  
 ### 🏅 7. AVA-Hosting: Best for Budget Moldova VPS
  
-🌐 **Website:** [ava.hosting](https://ava.hosting)
+🌐 **Website:** [ava.hosting]
  
 AVA-Hosting is a Moldova based provider in Chisinau that advertises DMCA Ignored hosting on its VPS and shared plans, with very low entry prices and flexible payment options. 💸
  
